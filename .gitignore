@@ -1,0 +1,17 @@
+# Python artifacts
+__pycache__/
+*.pyc
+
+# Virtual environments
+.venv/
+venv/
+
+# Env/config secrets
+.env
+
+# Logs
+system_health.log
+
+# OS noise
+Thumbs.db
+Desktop.ini

@@ -1,0 +1,15 @@
+{
+  "targets": [
+    { "name": "Google DNS", "host": "8.8.8.8" },
+    { "name": "Cloudflare DNS", "host": "1.1.1.1" },
+    { "name": "Localhost", "host": "127.0.0.1" },
+    { "name": "Fake Host", "host": "192.0.2.1" }
+  ],
+  "thresholds": {
+    "cpu_percent": 85,
+    "memory_percent": 85,
+    "disk_percent": 90
+  },
+  "log_file": "system_health.log",
+  "check_interval_minutes": 5
+}
